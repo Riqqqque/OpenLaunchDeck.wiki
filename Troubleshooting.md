@@ -67,9 +67,9 @@ Try this:
 
 ## Too Many Audio Outputs In The Soundboard Panel
 
-Windows can report duplicate output endpoints with the same visible name, especially after installing virtual audio software.
+Windows can report duplicate output endpoints with the same visible name, especially after installing virtual audio software. VoiceMeeter can also expose advanced buses such as `Voicemeeter In 1` through `Voicemeeter In 5`.
 
-OpenLaunchDeck hides duplicate names in the Soundboard and Settings selectors. If a hidden duplicate was already saved, the app keeps that saved device ID instead of silently erasing it.
+OpenLaunchDeck hides duplicate names and advanced VoiceMeeter buses in the Soundboard and Settings selectors. If a hidden device was already saved, the app keeps that saved device ID instead of silently erasing it.
 
 If Windows itself shows many duplicate outputs:
 

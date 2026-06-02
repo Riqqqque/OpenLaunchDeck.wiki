@@ -38,7 +38,9 @@ For long sounds:
 
 ## Output Device List
 
-Windows and virtual audio software can expose the same visible output name many times. OpenLaunchDeck hides duplicate names in the Soundboard and Settings selectors so the list stays usable.
+Windows and virtual audio software can expose the same visible output name many times. VoiceMeeter can also expose advanced buses such as `Voicemeeter In 1` through `Voicemeeter In 5`.
+
+OpenLaunchDeck hides duplicate names and those advanced VoiceMeeter buses in the Soundboard and Settings selectors so the list stays usable. The useful routes, such as `Voicemeeter Input`, `Voicemeeter AUX Input`, real headphones, and audio interfaces remain visible.
 
 If a duplicate device ID was already saved, OpenLaunchDeck keeps that saved device instead of silently erasing it.
 
