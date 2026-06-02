@@ -13,25 +13,25 @@ If you are new, start with Quick Start. If something goes wrong, jump to Trouble
 
 ## Start Here
 
-- [Quick Start](Quick-Start) - install, launch, pick a profile, and make your first button.
-- [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup) - USB MIDI connection, Programmer Mode, mapping checks, lighting, and calibration.
-- [Profiles, Pages, And Macros](Profiles-Pages-And-Macros) - how profiles, pages, buttons, and actions fit together.
-- [OBS WebSocket Setup](OBS-WebSocket-Setup) - replay buffer clips, screenshots, scene switching, and source toggles.
-- [Soundboard And Discord Routing](Soundboard-and-Discord-Routing) - local sounds, VoiceMeeter routing, duplicate output names, and quality fixes.
-- [Performance And Gaming](Performance-And-Gaming) - keep the app light while gaming or streaming.
-- [Troubleshooting](Troubleshooting) - common fixes for device, OBS, hotkey, update, and soundboard issues.
-- [Release And Update Flow](Release-and-Update-Flow) - install, update, checksums, and preserved user data.
+- [Quick Start](Quick-Start.md) - install, launch, pick a profile, and make your first button.
+- [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup.md) - USB MIDI connection, Programmer Mode, mapping checks, lighting, and calibration.
+- [Profiles, Pages, And Macros](Profiles-Pages-And-Macros.md) - how profiles, pages, buttons, and actions fit together.
+- [OBS WebSocket Setup](OBS-WebSocket-Setup.md) - replay buffer clips, screenshots, scene switching, and source toggles.
+- [Soundboard And Discord Routing](Soundboard-and-Discord-Routing.md) - local sounds, VoiceMeeter routing, duplicate output names, and quality fixes.
+- [Performance And Gaming](Performance-And-Gaming.md) - keep the app light while gaming or streaming.
+- [Troubleshooting](Troubleshooting.md) - common fixes for device, OBS, hotkey, update, and soundboard issues.
+- [Release And Update Flow](Release-and-Update-Flow.md) - install, update, checksums, and preserved user data.
 
 ## Current Release
 
-Latest verified release: `v0.1.30`
+Latest verified release: `v0.1.31`
 
 Release assets include:
 
-- `OpenLaunchDeckSetup-0.1.30.exe`
-- `OpenLaunchDeckSetup-0.1.30.exe.sha256`
-- `OpenLaunchDeck-0.1.30-Windows.zip`
-- `OpenLaunchDeck-0.1.30-Windows.zip.sha256`
+- `OpenLaunchDeckSetup-0.1.31.exe`
+- `OpenLaunchDeckSetup-0.1.31.exe.sha256`
+- `OpenLaunchDeck-0.1.31-Windows.zip`
+- `OpenLaunchDeck-0.1.31-Windows.zip.sha256`
 
 Install the setup EXE for normal use. The portable ZIP is useful for testing without replacing the installed copy.
 

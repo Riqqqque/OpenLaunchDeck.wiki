@@ -77,7 +77,7 @@ The first press may start the replay buffer. A later press saves a clip.
    - `ignore` for one-at-a-time sounds
    - `overlap` for layered effects
 
-To make Discord hear the sound, see [Soundboard And Discord Routing](Soundboard-and-Discord-Routing).
+To make Discord hear the sound, see [Soundboard And Discord Routing](Soundboard-and-Discord-Routing.md).
 
 ## 8. Where Files Live
 
