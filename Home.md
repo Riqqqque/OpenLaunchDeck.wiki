@@ -1,65 +1,64 @@
 # OpenLaunchDeck Wiki
 
-Welcome to the OpenLaunchDeck wiki.
-
 OpenLaunchDeck turns a Novation Launchpad Mini MK3 into a Windows macro deck for streaming, gaming, OBS control, soundboard playback, and everyday shortcuts.
 
-This wiki is written for two groups at the same time:
+This wiki is written for people who want a working setup first and technical details second. Start at the top, follow the checklists, and only jump deeper when something needs tuning.
 
-- New users who want to plug in the Launchpad and make useful buttons.
-- Contributors who want to understand how the app is supposed to work before changing it.
+## Fast Path
 
-If you are new, start with Quick Start. If something goes wrong, jump to Troubleshooting.
+If you just installed the app, do these in order:
+
+1. Install OpenLaunchDeck from the latest GitHub Release.
+2. Launch the app.
+3. Plug in the Launchpad Mini MK3.
+4. If the header says Simulation mode, press Reconnect.
+5. Pick the Basic PC, OBS Streaming, or Soundboard starter profile.
+6. Click a grid pad to edit it.
+7. Use Test Action in the editor to test from the app.
+8. Press the physical Launchpad pad to use it for real.
+
+Clicking a pad in the app only selects it for editing. It does not run the action.
 
 ## Start Here
 
-- [Quick Start](Quick-Start.md) - install, launch, pick a profile, and make your first button.
-- [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup.md) - USB MIDI connection, Programmer Mode, mapping checks, lighting, and calibration.
-- [Profiles, Pages, And Macros](Profiles-Pages-And-Macros.md) - how profiles, pages, buttons, and actions fit together.
-- [OBS WebSocket Setup](OBS-WebSocket-Setup.md) - replay buffer clips, screenshots, scene switching, and source toggles.
-- [Soundboard And Discord Routing](Soundboard-and-Discord-Routing.md) - local sounds, VoiceMeeter routing, duplicate output names, and quality fixes.
-- [Performance And Gaming](Performance-And-Gaming.md) - keep the app light while gaming or streaming.
-- [Troubleshooting](Troubleshooting.md) - common fixes for device, OBS, hotkey, update, and soundboard issues.
-- [Release And Update Flow](Release-and-Update-Flow.md) - install, update, checksums, and preserved user data.
+- [Quick Start](Quick-Start.md) - install, launch, pick a profile, and make the first useful buttons.
+- [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup.md) - USB MIDI, Programmer Mode, mapping checks, lighting, and calibration.
+- [Profiles, Pages, And Macros](Profiles-Pages-And-Macros.md) - profiles, pages, buttons, colors, dangerous buttons, and page switching.
+- [Button Recipes](Button-Recipes.md) - exact settings for common OBS, Discord, soundboard, and utility buttons.
+- [OBS WebSocket Setup](OBS-WebSocket-Setup.md) - replay buffer clips, screenshots, scene switching, source visibility, and mute controls.
+- [Soundboard And Discord Routing](Soundboard-and-Discord-Routing.md) - local playback, Discord routing, mic mix, sound quality, and common fixes.
+- [Performance And Gaming](Performance-And-Gaming.md) - keep the app light while gaming, streaming, and recording.
+- [Troubleshooting](Troubleshooting.md) - quick fixes for Launchpad, OBS, soundboard, Discord, hotkeys, startup, and updates.
+- [Release And Update Flow](Release-and-Update-Flow.md) - installs, updates, checksums, and preserved user data.
 
-## Release Assets
+## What You Can Do In The Current Release
 
-Release assets include:
+- Use the app without hardware in Simulation mode.
+- Edit an 8x8 Launchpad-style grid.
+- Connect a Launchpad Mini MK3 through USB MIDI.
+- Run actions from physical pad presses.
+- Light pads with configured colors and feedback states.
+- Create profiles and pages.
+- Use OBS WebSocket for clips, screenshots, scenes, source visibility, and mute controls.
+- Play local `.wav` and `.mp3` soundboard clips.
+- Route selected soundboard clips toward Discord through a Windows recording route.
+- Use hotkeys, including `F13` through `F24`.
+- Check for updates with checksum verification.
 
-- `OpenLaunchDeckSetup-<version>.exe`
-- `OpenLaunchDeckSetup-<version>.exe.sha256`
-- `OpenLaunchDeck-<version>-Windows.zip`
-- `OpenLaunchDeck-<version>-Windows.zip.sha256`
+## What OpenLaunchDeck Does Not Do By Itself
 
-Install the setup EXE for normal use. The portable ZIP is useful for testing without replacing the installed copy.
+- It does not install audio drivers for you.
+- It does not make Discord hear soundboard audio unless Discord is set to the correct input.
+- It does not bind Launchpad side buttons to page navigation by default.
+- It does not silently update itself.
+- It does not store your user data in the install folder.
 
-## What Works In The Current Release
+## Important Folder
 
-- Installable Windows desktop app.
-- 8x8 editable Launchpad grid.
-- Simulation mode when no Launchpad is connected.
-- Physical Launchpad Mini MK3 pad presses when MIDI ports are connected and mapped.
-- RGB lighting structure with page refresh and feedback states.
-- Profiles and pages stored in AppData.
-- Soundboard playback for local `.wav` and `.mp3` files.
-- Voice-chat soundboard routing through external virtual audio software.
-- OBS WebSocket actions for recording, streaming, replay buffer clips, screenshots, scene switching, and input mute toggles.
-- Hotkey actions, including extended function keys such as `F13` through `F24`.
-- Manual update checks with checksum verification.
+Your profiles, settings, backups, logs, MIDI mappings, and imported assets are stored here:
 
-## Known Limits
+```text
+%APPDATA%\OpenLaunchDeck
+```
 
-- OpenLaunchDeck does not install audio drivers. Voice-chat routing needs software such as VoiceMeeter or another virtual audio cable setup.
-- The Launchpad Mini MK3 8x8 grid is the supported macro surface. Extra hardware navigation buttons can be inspected in MIDI Debug, but they are not bound to previous/next app pages by default.
-- OBS actions need OBS running with WebSocket enabled.
-- Some games block normal keyboard automation. Use OBS WebSocket for clips/screenshots when possible.
-
-## User Data Location
-
-OpenLaunchDeck keeps user data outside the install folder:
-
-`%APPDATA%\OpenLaunchDeck`
-
-That folder contains settings, profiles, backups, logs, MIDI mappings, and imported assets.
-
-Program upgrades replace files under Program Files. They should not delete user data.
+Installer updates replace program files. They should not delete that AppData folder.

@@ -2,6 +2,18 @@
 
 This page starts with the fastest checks first.
 
+## First Three Checks
+
+Before going deep, check these:
+
+1. Is OpenLaunchDeck running the profile you think it is?
+2. Is the selected button enabled?
+3. Does **Test Action** work from the editor?
+
+If Test Action works but the physical Launchpad does not, troubleshoot MIDI.
+
+If Test Action fails too, troubleshoot the action settings.
+
 ## App Opens In Simulation Mode
 
 Simulation mode means no active Launchpad MIDI connection is available.
@@ -16,6 +28,21 @@ Try this:
 6. If multiple Launchpad ports exist, choose the `LPMiniMK3 MIDI` style port rather than the DAW/session port.
 
 Simulation mode is not an error. It lets you configure profiles without hardware.
+
+## The App Says Connected But Nothing Happens
+
+Check the exact pad path:
+
+1. Open `Device > MIDI Debug`.
+2. Press the physical pad.
+3. Confirm a raw MIDI message appears.
+4. Confirm the parsed button ID matches the pad, such as `A8`.
+5. Open the active profile and page in the main window.
+6. Select that same button ID.
+7. Confirm the action is not `No Action`.
+8. Confirm the button is enabled.
+
+If raw MIDI appears but the wrong button ID appears, run calibration.
 
 ## Connected But Pads Do Nothing
 
@@ -69,33 +96,47 @@ For OBS camera, mic, stream, replay, screenshot, and scene controls, prefer the 
 
 ## Too Many Audio Outputs In The Soundboard Panel
 
-Windows can report duplicate output endpoints with the same visible name, especially after installing virtual audio software. VoiceMeeter can also expose advanced buses such as `Voicemeeter In 1` through `Voicemeeter In 5`.
+Windows can report duplicate output endpoints with the same visible name, especially after installing audio routing software. Some drivers can also expose advanced buses that normal users do not need.
 
-OpenLaunchDeck hides duplicate names and advanced VoiceMeeter buses in the Soundboard and Settings selectors. If a hidden device was already saved, the app keeps that saved device ID instead of silently erasing it.
+OpenLaunchDeck hides duplicate names and advanced mixer buses in the Soundboard and Settings selectors. If a hidden device was already saved, the app keeps that saved device ID instead of silently erasing it.
 
 If Windows itself shows many duplicate outputs:
 
-1. Reboot after installing VoiceMeeter or other virtual audio software.
+1. Reboot after installing or removing audio routing software.
 2. Open Windows Sound Settings.
 3. Disable unused duplicate endpoints if Windows exposes them separately.
 4. Keep browser, game, and Discord playback on your real hardware output for the simple route.
-5. Use one virtual route for soundboard voice routing.
+5. Use one voice route for soundboard voice routing.
 
 ## Friends Cannot Hear Soundboard Clips
 
-1. Confirm the button has `Route To Voice Chat` enabled.
-2. Confirm OpenLaunchDeck Voice Chat Output points to the virtual cable playback device.
-3. Confirm Discord Input points to the matching virtual cable recording device.
-4. In VoiceMeeter, make sure the soundboard strip routes to the bus Discord uses.
-5. In Discord, use Mic Test while playing a clip.
+Use this exact checklist:
+
+1. Confirm the sound plays locally first.
+2. Confirm the button has `Route To Voice Chat` enabled.
+3. Open `Soundboard > Open Soundboard Panel`.
+4. Confirm Default Output is your real headphones, speakers, or audio interface.
+5. Confirm Voice Route Output is the route playback side.
+6. Confirm Route Microphone is on.
+7. Confirm Microphone Input is your real mic.
+8. In Discord `Voice & Video`, set Input Device to the route recording side, such as `CABLE Output (VB-Audio Virtual Cable)`.
+9. Keep Discord Output Device on your real headphones, speakers, or audio interface.
+10. Set Discord Noise Suppression to `None`.
+11. Turn Echo Cancellation off.
+12. Use Discord Mic Test while playing a routed clip.
+
+If Discord's input meter moves during the clip, Discord is receiving the soundboard route.
+
+If the meter does not move, Discord is listening to the wrong input or the route is not receiving audio.
 
 ## Soundboard Audio Sounds Bad
 
 Try this:
 
 - Lower OpenLaunchDeck button volume to `60` to `80`.
-- Lower the VoiceMeeter strip by `3 dB` to `6 dB`.
-- Disable Discord noise suppression, echo cancellation, noise reduction, and automatic gain control.
+- Set Discord noise suppression to `None`.
+- Disable Discord echo cancellation.
+- Disable Discord automatic gain control if the clip volume pumps up and down.
 - Use clean `.wav` or high-quality `.mp3` clips.
 - Avoid stacking multiple loud clips with `overlap`.
 
@@ -103,16 +144,16 @@ Try this:
 
 1. Set Discord output to `Default` or your real headphones, speakers, or audio interface.
 2. Make sure Windows output is still your real hardware output.
-3. Restart VoiceMeeter if Discord input is routed through it.
-4. Do not route Discord output back into the Discord input bus.
+3. Do not route Discord output back into the Discord input route.
+4. Restart Discord after changing Windows audio defaults.
 
 ## Browser Shows Audio Renderer Error
 
 1. Set Windows output to your real headphones, speakers, or audio interface.
 2. In OpenLaunchDeck, set Default Output to `System default`.
-3. Keep Voice Chat Output pointed at the virtual mixer input.
+3. Keep Voice Route Output separate from normal browser and Discord playback.
 4. Restart the browser after changing audio routes.
-5. If it still fails, restart VoiceMeeter and the Windows Audio service.
+5. If it still fails, restart the Windows Audio service.
 
 ## Launch At Startup Does Not Work
 
@@ -134,3 +175,16 @@ Open logs from:
 The main log is stored under:
 
 `%APPDATA%\OpenLaunchDeck\logs`
+
+## What To Send With A Bug Report
+
+Include:
+
+- OpenLaunchDeck version.
+- Windows version.
+- Whether the Launchpad is connected or Simulation mode is active.
+- The action type that failed.
+- The exact button ID, such as `A8`.
+- The last few lines from the OpenLaunchDeck log.
+- For OBS issues, the OBS WebSocket operation and OBS log.
+- For soundboard issues, the selected output/input devices and whether Discord Mic Test moves.
