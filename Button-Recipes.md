@@ -160,7 +160,7 @@ First make local playback work. Then use:
 - Volume: start at `50` to `70`
 - Already Playing: `restart`
 
-Then set Discord, your game, or another voice app input to the route recording device. For games with push-to-talk, hold push-to-talk while playing the soundboard clip. See [Soundboard And Voice Chat Routing](Soundboard-and-Discord-Routing.md) for the full checklist.
+Then set Discord, your game, or another voice app input to the route recording device. For games with push-to-talk, hold push-to-talk while playing the soundboard clip. See [Soundboard And Voice Chat Routing](Soundboard-and-Discord-Routing) for the full checklist.
 
 ## Stop All Sounds
 

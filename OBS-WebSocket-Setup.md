@@ -178,7 +178,7 @@ Supported OBS WebSocket operations include:
 
 `start_streaming` always requires confirmation in OpenLaunchDeck. The first press arms the button and the second deliberate press starts the stream. This protects against accidental clicks, pad bumps, and duplicate hardware events.
 
-For a full go-live safety checklist, see [Streaming Safety](Streaming-Safety.md).
+For a full go-live safety checklist, see [Streaming Safety](Streaming-Safety).
 
 For `switch_scene`, set `Scene Name` to the exact OBS scene name.
 

@@ -84,7 +84,7 @@ If the browser opens, the basic action path works.
 5. Confirm a raw MIDI message appears.
 6. Confirm the parsed button ID is `A1`.
 
-If the parsed ID is wrong or blank, go to [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup.md).
+If the parsed ID is wrong or blank, go to [Launchpad Mini MK3 Setup](Launchpad-Mini-MK3-Setup).
 
 ## 7. Make An OBS Clip Button
 
@@ -125,9 +125,9 @@ OpenLaunchDeck reports failure if OBS does not create the image file.
 
 If you hear it locally, the file and playback path work.
 
-To make Discord or in-game voice chat hear it too, see [Soundboard And Voice Chat Routing](Soundboard-and-Discord-Routing.md).
+To make Discord or in-game voice chat hear it too, see [Soundboard And Voice Chat Routing](Soundboard-and-Discord-Routing).
 
-For more common button setups, see [Button Recipes](Button-Recipes.md).
+For more common button setups, see [Button Recipes](Button-Recipes).
 
 ## 10. Stop Sounds
 

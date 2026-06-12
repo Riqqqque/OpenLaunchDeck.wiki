@@ -85,7 +85,7 @@ OpenLaunchDeck verifies the image exists before reporting success.
 
 ## Stream Started Unexpectedly
 
-Use the safety checklist in [Streaming Safety](Streaming-Safety.md).
+Use the safety checklist in [Streaming Safety](Streaming-Safety).
 
 Immediate checks:
 
