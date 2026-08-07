@@ -15,6 +15,7 @@
 
 **Streaming And Audio**
 
+- [Sound Library](Sound-Library)
 - [OBS WebSocket Setup](OBS-WebSocket-Setup)
 - [Streaming Safety](Streaming-Safety)
 - [Soundboard And Voice Chat](Soundboard-and-Discord-Routing)
